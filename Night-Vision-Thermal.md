@@ -1,0 +1,1 @@
+Attempts to enable Night Vision instead of the Thermal Helmet. If you have a glitched outfit, this will be faster on ground and it will be able to enable thermal in jets.
