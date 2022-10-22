@@ -1,0 +1,1 @@
+Buys all ammo types. Has no options. Hold any heavy weapon (in the same weapons slot as RPG) for it to buy everything.
