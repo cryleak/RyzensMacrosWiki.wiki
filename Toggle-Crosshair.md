@@ -1,0 +1,1 @@
+You can set a bind to toggle the crosshair, incase you want to toggle the crosshair.
