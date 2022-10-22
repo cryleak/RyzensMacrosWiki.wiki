@@ -1,0 +1,1 @@
+Spams whatever weapon is selected in the Heavy Weapons category (RPG, Homing, Grenades etc). Set binds correctly for it to work.
