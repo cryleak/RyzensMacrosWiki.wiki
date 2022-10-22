@@ -1,0 +1,1 @@
+Opens the Options Menu in order to EWO, instead of the Interaction Menu, which cannot be opened while ragdolled. It will only be useful if you are ragdolled for a long amount of time (you get shot by a few rockets and get kekd for example, so you ragdoll for longer)
