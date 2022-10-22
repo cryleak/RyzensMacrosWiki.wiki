@@ -1,0 +1,1 @@
+Enable this for crosshair to be enabled. Enable 2 screen setup if you have 2 screens, Crosshair will not work otherwise.
