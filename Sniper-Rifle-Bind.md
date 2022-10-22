@@ -1,1 +1,1 @@
-The bind for switching to your Sniper Rifle. The default is 9.
+The in-game bind for switching to your Sniper Rifle. The default is 9.
