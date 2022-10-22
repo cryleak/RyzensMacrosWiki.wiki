@@ -1,0 +1,1 @@
+Kills yourself incredibly fast. Has a few options that you can change. You need to use GTAHaX for it to work and make sure your In-Game Binds are set correctly.
