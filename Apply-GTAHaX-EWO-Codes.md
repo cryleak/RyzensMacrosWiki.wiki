@@ -1,0 +1,1 @@
+Removes EWO Cooldown. Does it very fast and also in a more efficient way. Works at any resolution. May fail if your PC is snail.
