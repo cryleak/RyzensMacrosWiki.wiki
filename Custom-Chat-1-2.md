@@ -1,0 +1,1 @@
+Custom Chat Macros. Modify them in CustomShit.ini. Only add the text you want to send. The rest of it will be done for you. If it is very slow for you, you have something interfering with the Keyboard Hook. Usually it is Flawless Widescreen or Guilded. Exit those if you want it to be fast.
