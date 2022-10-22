@@ -1,0 +1,1 @@
+Switches to Marksman Rifle and back to Heavy Sniper fast. You can make it faster with Faster Sniper Switch. Requires Sniper-Bind to be set.
