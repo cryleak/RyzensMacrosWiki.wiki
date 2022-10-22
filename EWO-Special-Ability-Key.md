@@ -1,0 +1,1 @@
+Passive EWO. It is the quick action bind. In the settings menu, it is called Toggle Special Ability. Set it to whatever Toggle Special Ability is. Also, go into the Interaction Menu, select Style, and set "Action" to something other than None. I recommend "Thumbs on Ears" because it ends very quickly.
