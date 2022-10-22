@@ -1,0 +1,1 @@
+Bind for your custom text spam. If it is very slow for you, you have something interfering with the Keyboard Hook. Usually it is Flawless Widescreen or Guilded. Exit those if you want it to be fast.
