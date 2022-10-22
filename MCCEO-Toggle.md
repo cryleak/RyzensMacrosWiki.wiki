@@ -1,0 +1,2 @@
+Quits CEO and very quickly attempts to join MC. It tries 50 times, in order to attempt to save you if the session is full of CEOs and MCs. There will be a slight delay where you can't register as a CEO/MC because it is full then, so it attempts 50 times in order to try and get the spot. Usually works.
+If you used it to register as MC, you can use it again, and this time it will register as CEO.
