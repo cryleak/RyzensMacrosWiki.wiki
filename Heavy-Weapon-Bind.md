@@ -1,0 +1,1 @@
+The bind for your heavy weapons (RPG, Homing, Grenade Launcher etc etc). Usually 4.
