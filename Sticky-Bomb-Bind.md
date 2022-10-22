@@ -1,0 +1,1 @@
+The bind for throwable explosives (Sticky Bomb, grenade, Proximity Mine etc).
