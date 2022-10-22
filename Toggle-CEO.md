@@ -1,0 +1,1 @@
+Toggles CEO. It automatically switches CEO Mode too. If CEO Mode is off, it will attempt to register as CEO. If it is on, it will attempt to quit CEO. Press it twice if CEO Mode is not correct.
