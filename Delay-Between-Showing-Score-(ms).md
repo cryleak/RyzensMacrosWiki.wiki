@@ -1,0 +1,1 @@
+How often it checks if the global is 1 in ms. More means more CPU Usage, and may hurt performance on shitty PCs. I recommend 50ms, it should not be very demanding.
