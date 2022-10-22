@@ -1,0 +1,1 @@
+In the 1.59 update, they added a new Jobs menu. There is no longer an option to enable/disable all Jobs. This macro does it for you. It is very fast and should not take too long to enable/disable the Jobs.
