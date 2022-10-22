@@ -1,0 +1,1 @@
+Starts the macros but doesn't save your config. Hotkeys will not work without this.
