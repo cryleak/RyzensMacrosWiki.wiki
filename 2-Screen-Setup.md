@@ -1,0 +1,1 @@
+Makes the crosshair work correctly if you have 2 screens. Must be of the same aspect ratio though.
