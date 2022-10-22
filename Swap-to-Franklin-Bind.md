@@ -1,0 +1,1 @@
+Bind for swapping to any of the 3 Story Mode characters. Doesn't have to be Franklin. Can be Michael or Trevor.
