@@ -1,0 +1,1 @@
+Respawns you very fast after you get killed.
