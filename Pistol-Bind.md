@@ -1,0 +1,1 @@
+The bind for switching to pistol. Usually 6.
