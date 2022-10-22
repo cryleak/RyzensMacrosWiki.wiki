@@ -1,0 +1,1 @@
+Custom Macros. Make them in CustomShit.ini. Do not add Send though. It will not work if you do add Send.
