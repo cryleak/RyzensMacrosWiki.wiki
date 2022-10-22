@@ -1,0 +1,1 @@
+Suspends the macros. I don't know why I put it in Chat Macros.
