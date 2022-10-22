@@ -1,0 +1,1 @@
+When you press this key, the Macro UI will be opened again. Useful if you pressed Hide GUI Button.
