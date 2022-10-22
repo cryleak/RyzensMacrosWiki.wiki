@@ -1,0 +1,1 @@
+Hides the GUI. You can open it again from the tray icon (bottom right in the taskbar) or using your Show UI Bind.
