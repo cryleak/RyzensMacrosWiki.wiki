@@ -1,0 +1,1 @@
+If this is on, you will be able to Paste things in GTA Chat (CTRL + V). You can not hold Control and press V at the same time in gameplay though, which might be an issue for some people. I don't know. Decide if its worth it. Only works with up to 140 characters as that is how many characters you can type in GTA Chat.
