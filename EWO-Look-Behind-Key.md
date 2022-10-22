@@ -1,0 +1,1 @@
+The key for looking backwards. Usually it is C. Required for EWO to be instant and for it to work if you shot your weapon.
