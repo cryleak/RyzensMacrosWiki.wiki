@@ -1,0 +1,1 @@
+Makes Sniper Switch faster. Not much else.
