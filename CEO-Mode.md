@@ -1,0 +1,1 @@
+Check this if you are in a CEO. Do not check this if you not in a CEO. The Toggle CEO Macro (Buttons/Misc) will automatically set CEO Mode. It will make macros work in both Non CEO and CEO.
