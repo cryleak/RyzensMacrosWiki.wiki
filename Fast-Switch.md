@@ -1,0 +1,1 @@
+Presses tab after you switch to a weapon, removing the delay where you can't select a weapon right after you respawn. Set your weapon binds correctly or it will not work. Most useful for fast-paced AW like Base and LSIA.
