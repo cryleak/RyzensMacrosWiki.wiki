@@ -1,0 +1,1 @@
+Your Melee bind in order to punch. Usually R. Left click does not work after you respawn for some dumb reason.
