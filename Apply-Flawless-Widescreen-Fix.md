@@ -1,0 +1,1 @@
+Makes macros be fast while still having the massive FOV of Flawless Widescreen. You can't restart Flawless Widescreen or change settings after you apply this fix, you will have to restart the game if you want to do that. It will NOT remove cutscene black bars for some reason.
