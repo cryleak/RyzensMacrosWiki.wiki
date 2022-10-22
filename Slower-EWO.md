@@ -1,0 +1,1 @@
+Makes EWO look nicer for clips. Fast Respawn abuses the fast respawn EWO bug where if you shoot an RPG at the floor and attempt to switch to a story mode character, then decline to go to story mode, it will respawn you very quickly. Sticky Bomb EWO switches to an Assault Rifle and then uses a sticky bomb. The rest of them require no EWO Cooldown.
