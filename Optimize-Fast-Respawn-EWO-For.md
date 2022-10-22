@@ -1,0 +1,1 @@
+Set this to RPG and Fast Respawn EWO will work when you are holding an RPG. Set this to Homing and Fast Respawn EWO will work when you are holding a Homing Launcher.
