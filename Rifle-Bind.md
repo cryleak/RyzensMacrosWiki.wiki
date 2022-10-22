@@ -1,0 +1,1 @@
+The key for switching to an Assault Rifle. Usually 8.
