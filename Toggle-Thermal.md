@@ -1,0 +1,1 @@
+Macro to toggle Thermal Helmet. Has some options in Options (Night Vision Thermal).
