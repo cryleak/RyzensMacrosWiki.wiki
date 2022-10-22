@@ -1,0 +1,1 @@
+Closes the macros. Also closes all windows of GTAHaX for good measure.
