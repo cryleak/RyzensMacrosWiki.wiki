@@ -1,0 +1,1 @@
+Spams shut up. I decided for this because spamming Space is basically the same as telling people to shut up, therefore I just made it say shut up. If it is very slow for you, you have something interfering with the Keyboard Hook. Usually it is Flawless Widescreen or Guilded. Exit those if you want it to be fast.
