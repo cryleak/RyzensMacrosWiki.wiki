@@ -1,0 +1,1 @@
+Makes BST faster but if it fails to open CEO menu, it will EWO unless you are on cooldown.
