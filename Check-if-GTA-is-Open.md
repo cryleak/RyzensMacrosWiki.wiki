@@ -1,0 +1,1 @@
+It will run a check every 200ms to check if GTA is still running. If it is not, it will open a Message Box and close the macros if you click Ok or wait 10 seconds.
