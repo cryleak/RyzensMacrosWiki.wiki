@@ -1,0 +1,2 @@
+The text you want to be spammed in Custom Text Spam. If it is very slow for you, you have something interfering with the Keyboard Hook. Usually it is Flawless Widescreen or Guilded. Exit those if you want it to be fast.
+Disable Raw Text if you want to be able to make a space. Do {Space} then. It will not save otherwise.
