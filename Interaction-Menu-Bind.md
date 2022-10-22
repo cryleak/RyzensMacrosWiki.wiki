@@ -1,0 +1,1 @@
+The bind for your interaction menu. Almost NONE of the macros will work if this is not set correctly. Usually it is M.
