@@ -1,1 +1,0 @@
-Sets the score global to 12345678. Use Cheat Engine and search for this value, then lock it so it is always 0. 100% reliable method. Slightly inconvenient though. The other method is 99% reliable and far more convenient.
