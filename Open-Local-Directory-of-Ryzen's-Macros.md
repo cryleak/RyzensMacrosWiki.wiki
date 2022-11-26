@@ -1,0 +1,1 @@
+This is the directory where the custom script, your config, the assets etc. is stored. It is located in Documents\Ryzen's Macros. You can not move anything or the config will not work. It will only load and create configs in that place.
