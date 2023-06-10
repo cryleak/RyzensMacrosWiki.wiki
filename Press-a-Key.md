@@ -1,0 +1,1 @@
+Once you type in something (for example F15), then press enter, if you go into GTA and press K, it will send that key, in this example it will send F15. This is pretty useless normally, but you can use this in order to get access to more useless keys so you can practically "unbind" things this way. This is because GTA sucks and doesn't let you completely unbind anything.
